@@ -45,13 +45,11 @@ public class PrincipalControlador {
 
     @FXML
     private void initialize() {
-        // H1 Listado de vehículos
         tabla.setItems(listado);
         colTipo.setCellValueFactory(new PropertyValueFactory<>("tipo"));
         colMatricula.setCellValueFactory(new PropertyValueFactory<>("matricula"));
         colPropietario.setCellValueFactory(new PropertyValueFactory<>("propietario"));
 
-        // H2 Búsqueda: cada cambio en los filtros actualiza el listado
         choiceTipo.getItems().add(TODOS);
         choiceTipo.getItems().addAll(TallerService.TIPOS);
         choiceTipo.setValue(TODOS);
