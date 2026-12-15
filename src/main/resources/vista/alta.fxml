@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ChoiceBox?>
+<?import javafx.scene.control.DatePicker?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.layout.GridPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.Region?>
+<?import javafx.scene.layout.VBox?>
+
+<BorderPane prefWidth="800" stylesheets="@../css/estilo.css"
+            xmlns="http://javafx.com/javafx" xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="tallermecanico.controlador.AltaControlador">
+    <top>
+        <fx:include source="cabecera.fxml"/>
+    </top>
+    <center>
+        <VBox spacing="18">
+            <padding>
+                <Insets bottom="20" left="20" right="20" top="16"/>
+            </padding>
+            <Label styleClass="titulo" text="Nuevo vehículo"/>
+            <GridPane hgap="14" vgap="14">
+                <Label text="Matrícula *" GridPane.columnIndex="0" GridPane.rowIndex="0"/>
+                <HBox alignment="CENTER_LEFT" spacing="14" GridPane.columnIndex="1" GridPane.rowIndex="0">
+                    <TextField fx:id="txtMatricula" prefWidth="220" promptText="1234ABC"/>
+                    <Label text="Tipo *"/>
+                    <ChoiceBox fx:id="choiceTipo" prefWidth="180"/>
+                </HBox>
+                <Label text="Fecha de matriculación" GridPane.columnIndex="0" GridPane.rowIndex="1"/>
+                <DatePicker fx:id="dateFecha" prefWidth="220" promptText="dd/mm/aaaa" GridPane.columnIndex="1" GridPane.rowIndex="1"/>
+                <Label text="Propietario *" GridPane.columnIndex="0" GridPane.rowIndex="2"/>
+                <TextField fx:id="txtPropietario" promptText="Nombre y apellidos" GridPane.columnIndex="1" GridPane.rowIndex="2"/>
+                <Label text="Teléfono" GridPane.columnIndex="0" GridPane.rowIndex="3"/>
+                <TextField fx:id="txtTelefono" promptText="Solo números" GridPane.columnIndex="1" GridPane.rowIndex="3"/>
+            </GridPane>
+            <HBox alignment="CENTER_LEFT" spacing="12">
+                <Label text="* Campos obligatorios"/>
+                <Region HBox.hgrow="ALWAYS"/>
+                <Button onAction="#volver" text="Volver"/>
+                <Button defaultButton="true" onAction="#guardar" styleClass="boton-destacado" text="Guardar"/>
+            </HBox>
+        </VBox>
+    </center>
+</BorderPane>
