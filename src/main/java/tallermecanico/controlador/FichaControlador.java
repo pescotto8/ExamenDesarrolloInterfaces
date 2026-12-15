@@ -63,7 +63,8 @@ public class FichaControlador {
     private void actualizarHistorial() {
         listado.setAll(vehiculo.getReparaciones());
         // H8 Ver totales
-
+        lblNumero.setText("Reparaciones: " + vehiculo.getReparaciones().size());
+        lblCoste.setText("Coste total: " + Formato.euros(vehiculo.getCosteTotal()));
     }
 
     // H7 Registrar reparación
