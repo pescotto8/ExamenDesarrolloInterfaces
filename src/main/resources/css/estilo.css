@@ -1,0 +1,122 @@
+/* Manual de estilo: azul #1F3A5F, amarillo #F5B700, blanco y grises */
+
+.root {
+    -fx-font-family: "Segoe UI";
+    -fx-font-size: 14pt;
+    -fx-background-color: white;
+    -fx-accent: #F5B700;
+    -fx-focus-color: #1F3A5F;
+    -fx-faint-focus-color: transparent;
+}
+
+.label {
+    -fx-text-fill: #333333;
+}
+
+/* Cabecera común */
+.cabecera {
+    -fx-background-color: #1F3A5F;
+    -fx-padding: 10 20 10 20;
+}
+
+.cabecera .label {
+    -fx-text-fill: white;
+}
+
+.logo {
+    -fx-background-color: white;
+    -fx-background-radius: 6;
+    -fx-padding: 2 6 2 6;
+}
+
+/* Textos */
+.titulo {
+    -fx-font-size: 22pt;
+    -fx-font-weight: bold;
+    -fx-text-fill: #1F3A5F;
+}
+
+.subtitulo {
+    -fx-font-size: 16pt;
+    -fx-text-fill: #1F3A5F;
+}
+
+.dato {
+    -fx-font-weight: bold;
+}
+
+/* Botones: azul para los principales, amarillo para la acción destacada */
+.button {
+    -fx-background-color: #1F3A5F;
+    -fx-text-fill: white;
+    -fx-background-radius: 6;
+    -fx-border-color: transparent;
+    -fx-border-radius: 6;
+    -fx-padding: 6 18 6 18;
+}
+
+.button:hover {
+    -fx-background-color: #2C4F7F;
+}
+
+.button:focused {
+    -fx-border-color: #808080;
+}
+
+.boton-destacado {
+    -fx-background-color: #F5B700;
+    -fx-text-fill: #1F3A5F;
+    -fx-font-weight: bold;
+}
+
+.boton-destacado:hover {
+    -fx-background-color: #FFCB2E;
+}
+
+.boton-papelera {
+    -fx-background-color: #E6E6E6;
+    -fx-padding: 4 10 4 10;
+}
+
+.boton-papelera:hover {
+    -fx-background-color: #CCCCCC;
+}
+
+/* Tablas */
+.table-view .column-header,
+.table-view .filler,
+.table-view .column-header-background {
+    -fx-background-color: #1F3A5F;
+}
+
+.table-view .column-header .label {
+    -fx-padding: 0 10 0 10;
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+    -fx-alignment: center-left;
+}
+
+.table-row-cell {
+    -fx-cell-size: 42;
+}
+
+.table-cell {
+    -fx-alignment: center-left;
+    -fx-padding: 0 10 0 10;
+    -fx-text-fill: #333333;
+}
+
+.table-row-cell:filled:selected {
+    -fx-background-color: #F5B700;
+}
+
+.table-row-cell:filled:selected .table-cell {
+    -fx-text-fill: #1F3A5F;
+}
+
+/* Resumen y totales */
+.resumen {
+    -fx-background-color: #F2F2F2;
+    -fx-background-radius: 6;
+    -fx-padding: 10 16 10 16;
+}
