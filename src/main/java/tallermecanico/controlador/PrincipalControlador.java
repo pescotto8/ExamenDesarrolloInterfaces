@@ -57,7 +57,6 @@ public class PrincipalControlador {
         choiceTipo.getSelectionModel().selectedItemProperty()
                 .addListener((obs, old, nuevo) -> actualizarListado());
 
-        // H3 Baja de vehículo: un botón papelera en cada fila
         colEliminar.setCellValueFactory(new PropertyValueFactory<>("matricula"));
         colEliminar.setCellFactory(column -> crearCeldaEliminar());
 
